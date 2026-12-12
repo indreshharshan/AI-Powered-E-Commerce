@@ -9,7 +9,7 @@
 &nbsp;
 [![GitHub Forks](https://img.shields.io/github/forks/yourusername/shopper-ai?style=for-the-badge&logo=github&color=00C853&labelColor=1a1a2e)](https://github.com/yourusername/shopper-ai)
 &nbsp;
-[![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge&labelColor=1a1a2e)](LICENSE)
+
 
 <br/>
 
